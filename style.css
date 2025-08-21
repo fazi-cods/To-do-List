@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgb(59, 111, 157);
+}
+
+/* .video{
+    margin-top: 120PX;
+    position: absolute;
+    border-radius: 20px;
+    right: 0;
+    z-index: -1;
+    top: 0%;
+    width: 100%;
+    background-size: cover;
+    height: 80%; */
+/* } */
+h1 {
+    padding-top: 10px;
+    color: white;
+    text-align: center;
+    align-items: center;
+    margin-top: 50px;
+    cursor: pointer;
+    margin-top: 150px;
+}
+
+.all {
+    width: 700px;
+    border-radius: 20px;
+    padding-bottom: 20px;
+    box-shadow: 1px 10px 20px 10px rgb(166, 163, 163);
+    margin-left: 25vw;
+    background-color: rgb(48, 83, 139);
+}
+p{
+    position: absolute;
+    bottom: 0;
+    right: 45%;
+}
+#todo {
+    padding: 10px;
+    width: 480px;
+    border-color: blue;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+#todo:hover{
+    border: 2px solid green;
+}
+#add-button {
+    padding: 11.5px;
+    width: 60px;
+    background-color: green;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#add-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#update-button {
+    padding: 11.5px;
+    width: 80px;
+    background-color: green;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#update-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#edit-button {
+    padding: 9.5px;
+    width: 60px;
+    background-color: green;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    position: absolute;
+    right: 90px;
+    border-radius: 10px;
+
+}
+#edit-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#delete-button {
+    padding: 9.5px;
+    width: 75px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    border-radius: 10px;
+}
+
+li {
+    height: 30px;
+    width: 550px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: rgb(188, 193, 193);
+    margin-top: 10px;
+}
